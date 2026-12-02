@@ -1,7 +1,0 @@
----
-hu:
-  js:
-    work_packages:
-      default_queries:
-        milestones: Mérföldkövek
-      label_gantt_chart_plural: Gantt-diagram
