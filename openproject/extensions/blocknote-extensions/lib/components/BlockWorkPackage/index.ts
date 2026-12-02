@@ -1,1 +1,0 @@
-export { openProjectWorkPackageBlockSpec } from './spec';

@@ -1,7 +1,0 @@
----
-pl:
-  js:
-    work_packages:
-      default_queries:
-        milestones: Kamienie milowe
-      label_gantt_chart_plural: Wykresy Gantta

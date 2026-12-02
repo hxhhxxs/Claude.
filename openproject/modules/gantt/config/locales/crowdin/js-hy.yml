@@ -1,7 +1,0 @@
----
-hy:
-  js:
-    work_packages:
-      default_queries:
-        milestones: Հանգրվաններ
-      label_gantt_chart_plural: Գանտի գծապատկերներ
